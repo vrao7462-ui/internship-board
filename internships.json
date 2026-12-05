@@ -1,0 +1,93 @@
+
+[
+    {
+        "id": 1,
+        "title": "Frontend Developer Intern",
+        "company": "TechNova Solutions",
+        "domain": "Web Development",
+        "location": "Remote",
+        "duration": "3 Months",
+        "stipend": "₹10,000/month",
+        "description": "Work with HTML, CSS and JavaScript to create responsive websites and improve user experience."
+    },
+    {
+        "id": 2,
+        "title": "Data Analyst Intern",
+        "company": "DataSphere",
+        "domain": "Data Analytics",
+        "location": "Jaipur",
+        "duration": "6 Months",
+        "stipend": "₹12,000/month",
+        "description": "Analyze datasets using Excel, SQL and Python and create business dashboards."
+    },
+    {
+        "id": 3,
+        "title": "UI/UX Design Intern",
+        "company": "Pixel Studio",
+        "domain": "Design",
+        "location": "Remote",
+        "duration": "3 Months",
+        "stipend": "₹8,000/month",
+        "description": "Design modern user interfaces, wireframes and interactive prototypes using Figma."
+    },
+    {
+        "id": 4,
+        "title": "Python Developer Intern",
+        "company": "CodeLabs",
+        "domain": "Software Development",
+        "location": "Bangalore",
+        "duration": "4 Months",
+        "stipend": "₹15,000/month",
+        "description": "Develop Python applications and learn backend programming and database management."
+    },
+    {
+        "id": 5,
+        "title": "Digital Marketing Intern",
+        "company": "Growth Media",
+        "domain": "Marketing",
+        "location": "Delhi",
+        "duration": "3 Months",
+        "stipend": "₹7,000/month",
+        "description": "Manage social media campaigns, SEO activities and digital marketing strategies."
+    },
+    {
+        "id": 6,
+        "title": "Machine Learning Intern",
+        "company": "Future AI",
+        "domain": "AI & ML",
+        "location": "Remote",
+        "duration": "6 Months",
+        "stipend": "₹18,000/month",
+        "description": "Explore machine learning algorithms, data preprocessing and predictive models."
+    },
+    {
+        "id": 7,
+        "title": "Full Stack Developer Intern",
+        "company": "WebCraft Technologies",
+        "domain": "Web Development",
+        "location": "Pune",
+        "duration": "6 Months",
+        "stipend": "₹15,000/month",
+        "description": "Build complete web applications and work with frontend and backend technologies."
+    },
+    {
+        "id": 8,
+        "title": "Business Analyst Intern",
+        "company": "InsightWorks",
+        "domain": "Data Analytics",
+        "location": "Mumbai",
+        "duration": "3 Months",
+        "stipend": "₹10,000/month",
+        "description": "Research business requirements, analyze performance and prepare reports."
+    },
+    {
+        "id": 9,
+        "title": "Graphic Design Intern",
+        "company": "Creative Minds",
+        "domain": "Design",
+        "location": "Remote",
+        "duration": "2 Months",
+        "stipend": "₹6,000/month",
+        "description": "Create engaging graphics, social media posts and visual brand assets."
+    }
+]

@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover internship opportunities and find internships matching your skills.">
+    <title>InternHub | Find Your Future</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#" class="logo">Intern<span>Hub.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#internships">Internships</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <section class="hero" id="home">
+            <p class="hero-tag">YOUR CAREER STARTS HERE</p>
+
+            <h1>Find Your Future.</h1>
+
+            <p>
+                Discover exciting internship opportunities,
+                develop your skills and take the first step
+                towards your dream career.
+            </p>
+
+            <a href="#internships" class="hero-btn">
+                Explore Internships
+            </a>
+        </section>
+
+        <section class="internships-section" id="internships">
+
+            <div class="section-heading">
+                <p class="subtitle">EXPLORE OPPORTUNITIES</p>
+                <h2>Latest Internships</h2>
+                <p>Find the right opportunity for your career.</p>
+            </div>
+
+            <form class="filters" id="filterForm">
+
+                <div class="filter-group">
+                    <label for="searchInput">
+                        Search Internships
+                    </label>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search role, company or location..."
+                    >
+                </div>
+
+                <div class="filter-group">
+                    <label for="domainFilter">
+                        Select Domain
+                    </label>
+
+                    <select id="domainFilter">
+                        <option value="all">All Domains</option>
+                    </select>
+                </div>
+
+                <button type="reset" class="reset-btn">
+                    Reset Filters
+                </button>
+
+            </form>
+
+            <p id="resultCount" role="status" aria-live="polite">
+                Loading internships...
+            </p>
+
+            <div id="internshipList" class="internship-grid">
+            </div>
+
+            <div id="emptyState" class="message" hidden>
+                <h3>No Internships Found</h3>
+                <p>Try another keyword or select a different domain.</p>
+            </div>
+
+            <div id="errorState" class="message error" hidden>
+                <h3 role="alert">Unable to load internships</h3>
+                <p>Please try again.</p>
+                <button id="retryBtn" type="button">
+                    Try Again
+                </button>
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+            <h2>About InternHub</h2>
+
+            <p>
+                InternHub is a student-focused internship board
+                designed to help beginners explore career
+                opportunities through a simple, accessible
+                and responsive platform.
+            </p>
+
+            <p>
+                This website is an educational project.
+                All internship listings are fictional.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>InternHub.</h2>
+        <p>Discover. Learn. Grow.</p>
+        <p>&copy; 2026 InternHub | Student Project</p>
+        <p>Built with HTML, CSS and JavaScript</p>
+    </footer>
+
+</body>
+</html>
